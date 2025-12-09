@@ -1,0 +1,12 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+# Log File (used by boot.dev)
+game_state.jsonl
+
+# Virtual environments
+.venv
