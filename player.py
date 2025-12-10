@@ -1,11 +1,12 @@
+import pygame
+from constants import PLAYER_RADIUS, LINE_WIDTH
+from circleshape import CircleShape
 
-from constants.py import PLAYER_RADIUS, LINE_WIDTH
-
-Player(CircleShape):
+class Player(CircleShape):
 
     def __init__(self, x, y):
         super().__init__(x, y, PLAYER_RADIUS)
-        rotation = 0
+        self.rotation = 0
     
     def triangle(self):
         forward = pygame.Vector2(0, 1).rotate(self.rotation)
