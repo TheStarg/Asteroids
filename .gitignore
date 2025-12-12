@@ -6,7 +6,7 @@ dist/
 wheels/
 *.egg-info
 # Log File (used by boot.dev)
-game_state.jsonl
+*.jsonl
 
 # Virtual environments
 .venv
